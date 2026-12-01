@@ -36,7 +36,7 @@ async def health_check():
     return {"status": "ok", "service": "domain_healthcare"}
 
 
-app.include_router(auth.router, prefix="/api/v1")
-app.include_router(schedules.router, prefix="/api/v1")
-app.include_router(appointments.router, prefix="/api/v1")
-app.include_router(billing.router, prefix="/api/v1")
+app.include_router(auth.router)
+app.include_router(schedules.router)
+app.include_router(appointments.router)
+app.include_router(billing.router)
